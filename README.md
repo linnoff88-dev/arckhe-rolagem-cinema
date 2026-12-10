@@ -1,6 +1,6 @@
-# 🎬 rolagem-carckhe
+# 🎬 rolagem-cinema
 
-[![Rolagem Carckhe](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-rolagem-carckhe/rolagem-carckhe/guia/)
+[![Rolagem Cinema](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-rolagem-cinema/guia/)
 
 **🇧🇷 Português · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,19 +10,19 @@
 
 Um kit para criar **sites em que a rolagem é o filme**. A pessoa rola e o vídeo anda junto, a abertura ganha profundidade em camadas, seções ficam paradas enquanto o conteúdo muda, faixas correm para o lado, cortinas revelam, o fundo muda de cor. Tudo isso com HTML de verdade por cima e uma verificação automática que rola a página inteira procurando defeitos.
 
-É uma **skill** para Claude Code e Codex (as instruções que o agente segue) mais um **motor** próprio em JavaScript puro, sem dependências. Quem tem dúvida escolhe num **cardápio** de estruturas, estilos, formatos e geradores; quem já sabe pede direto ("site de produto, carckhe escuro, vídeo pela Agnes").
+É uma **skill** para Claude Code e Codex (as instruções que o agente segue) mais um **motor** próprio em JavaScript puro, sem dependências. Quem tem dúvida escolhe num **cardápio** de estruturas, estilos, formatos e geradores; quem já sabe pede direto ("site de produto, cinema escuro, vídeo pela Agnes").
 
 ## Comece por aqui: cole este pedido na sua IA
 
 Abra o Claude Code ou o Codex numa pasta vazia e cole:
 
 ```text
-Leia o repositório https://github.com/linnoff88-dev/rolagem-carckhe (o README e a pasta skill/rolagem-carckhe, começando pelo SKILL.md) e siga a skill rolagem-carckhe para fazer um site para mim. Comece pela conversa de começo: me pergunte o que é, para quem, qual a ação no fim e o momento que a pessoa deve lembrar. Se eu disser que não sei o estilo, me mostre o cardápio (formatos, estruturas, estilos visuais e de onde podem vir as imagens) com a sua sugestão e o porquê, em linguagem simples. Não gere imagem, não gaste crédito em nenhum gerador e não instale nada antes do meu sim. No fim, rode o teste no computador, no celular e sem movimento, me mostre as folhas e me diga o que foi e o que não foi verificado.
+Leia o repositório https://github.com/linnoff88-dev/rolagem-cinema (o README e a pasta skill/rolagem-cinema, começando pelo SKILL.md) e siga a skill rolagem-cinema para fazer um site para mim. Comece pela conversa de começo: me pergunte o que é, para quem, qual a ação no fim e o momento que a pessoa deve lembrar. Se eu disser que não sei o estilo, me mostre o cardápio (formatos, estruturas, estilos visuais e de onde podem vir as imagens) com a sua sugestão e o porquê, em linguagem simples. Não gere imagem, não gaste crédito em nenhum gerador e não instale nada antes do meu sim. No fim, rode o teste no computador, no celular e sem movimento, me mostre as folhas e me diga o que foi e o que não foi verificado.
 ```
 
 ## 📖 Guia de uso
 
-Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-rolagem-carckhe/rolagem-carckhe/guia/**
+Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-rolagem-cinema/guia/**
 
 <!-- VIDEO: explicavideo do projeto entra aqui quando publicado -->
 
@@ -30,10 +30,10 @@ Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckh
 
 | Exemplo | Estrutura | Mídia | Abrir |
 |---|---|---|---|
-| **Pausa** | pôster tipográfico | nenhuma: só letra | [exemplos/pausa](https://linnoff88-dev.github.io/arckhe-rolagem-carckhe/rolagem-carckhe/exemplos/pausa/) |
-| **Fecha Mês** | palco dividido | nenhuma: interface que funciona sobre dados de exemplo | [exemplos/fecha-mes](https://linnoff88-dev.github.io/arckhe-rolagem-carckhe/rolagem-carckhe/exemplos/fecha-mes/) |
-| **Mata Funda** | filme contínuo | imagens do Codex, vídeo da Agnes | [exemplos/mata-funda](https://linnoff88-dev.github.io/arckhe-rolagem-carckhe/rolagem-carckhe/exemplos/mata-funda/) |
-| **Ateliê Norte** | galeria / catálogo | imagens do Codex; feito por um agente novo só com o kit, como teste | [exemplos/atelie-norte](https://linnoff88-dev.github.io/arckhe-rolagem-carckhe/rolagem-carckhe/exemplos/atelie-norte/) |
+| **Pausa** | pôster tipográfico | nenhuma: só letra | [exemplos/pausa](https://linnoff88-dev.github.io/arckhe-rolagem-cinema/exemplos/pausa/) |
+| **Fecha Mês** | palco dividido | nenhuma: interface que funciona sobre dados de exemplo | [exemplos/fecha-mes](https://linnoff88-dev.github.io/arckhe-rolagem-cinema/exemplos/fecha-mes/) |
+| **Mata Funda** | filme contínuo | imagens do Codex, vídeo da Agnes | [exemplos/mata-funda](https://linnoff88-dev.github.io/arckhe-rolagem-cinema/exemplos/mata-funda/) |
+| **Ateliê Norte** | galeria / catálogo | imagens do Codex; feito por um agente novo só com o kit, como teste | [exemplos/atelie-norte](https://linnoff88-dev.github.io/arckhe-rolagem-cinema/exemplos/atelie-norte/) |
 
 Todos são marcas fictícias. Cada um tem um efeito assinatura que só ele tem: o barulho que congela quando a palavra chega (Pausa), o divisor que segue a rolagem e pode ser arrastado (Fecha Mês), o fruto que abre e vira chocolate (Mata Funda).
 
@@ -49,10 +49,10 @@ Tudo abaixo é a parte técnica: o que a IA usa por baixo. Para montar do zero, 
 |---|---|
 | **Estruturas** | filme contínuo · editorial em capítulos · superfície viva · mundo contínuo · pôster tipográfico · galeria/catálogo · palco dividido · corte rítmico |
 | **Formatos** | produto físico · app/software · serviço · manifesto · portfólio · cardápio · história de origem · viagem/processo · evento · comparação · curso · página pessoal |
-| **Mundos visuais** | carckhe escuro · editorial claro · documental · luz dura · macro · arquitetônico · noturno · desenho técnico · sem imagem |
+| **Mundos visuais** | cinema escuro · editorial claro · documental · luz dura · macro · arquitetônico · noturno · desenho técnico · sem imagem |
 | **Geradores** | só código · suas fotos · Codex · Agnes · Seedance · Kling · Veo · outro (mesmo contrato) |
 
-Detalhes em [`skill/rolagem-carckhe/cardapio/`](skill/rolagem-carckhe/cardapio/).
+Detalhes em [`skill/rolagem-cinema/cardapio/`](skill/rolagem-cinema/cardapio/).
 
 ## O processo, do início ao fim
 
@@ -60,8 +60,8 @@ Quem faz: 🧠 você conversando com o agente · ⚙️ script · 🤖 o agente 
 
 | # | Passo | Comando | Quem |
 |---|---|---|---|
-| 1 | Instalar a skill | copie `skill/rolagem-carckhe/` para `~/.claude/skills/` (Claude Code) ou `.agents/skills/` (Codex) | 🧠 |
-| 2 | Instalar o verificador (uma vez) | `cd skill/rolagem-carckhe && npm install` | ⚙️ |
+| 1 | Instalar a skill | copie `skill/rolagem-cinema/` para `~/.claude/skills/` (Claude Code) ou `.agents/skills/` (Codex) | 🧠 |
+| 2 | Instalar o verificador (uma vez) | `cd skill/rolagem-cinema && npm install` | ⚙️ |
 | 3 | Conversa de começo: o que é, para quem, a ação, o momento para lembrar; quem tem dúvida recebe o cardápio | peça ao agente "quero um site com rolagem para …" ou rode `node scripts/escolher.mjs` | 🧠 |
 | 4 | Jornada, estrutura, efeito assinatura, curva de sentimento e roteiro de efeitos | o agente escreve no `BRIEF.md` e no `plano.json` | 🤖 |
 | 5 | Trava contra repetição (4 de 6 diferentes de cada site já feito) | `node scripts/impressao.mjs --plano <site>/plano.json --registro impressoes.json` | ⚙️ |
@@ -74,7 +74,7 @@ Quem faz: 🧠 você conversando com o agente · ⚙️ script · 🤖 o agente 
 ## Estrutura do repositório
 
 ```
-skill/rolagem-carckhe/
+skill/rolagem-cinema/
   SKILL.md                 o roteiro que o agente segue
   cardapio/                estruturas, efeitos, estilos, formatos, geradores (+ cardapio.json)
   regras/                  acabamento e sentimento

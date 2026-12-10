@@ -1,9 +1,9 @@
 {
-  "name": "rolagem-carckhe",
+  "name": "rolagem-cinema",
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "description": "Ferramentas do kit rolagem-carckhe: servidor local e verificador por navegador",
+  "description": "Ferramentas do kit rolagem-cinema: servidor local e verificador por navegador",
   "license": "MIT",
   "dependencies": {
     "playwright-core": "^1.63.0",

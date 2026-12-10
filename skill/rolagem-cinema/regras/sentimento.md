@@ -34,7 +34,7 @@ Complete: **"É o site onde ___."** com uma experiência, não com o nome de um 
 
 ## 5. Ritmo é emoção
 - Trecho curto = energia; trecho longo = peso. O pico é o mais longo.
-- Entre 8 e 14 telas é um bom tamanho para páginas de carckhe; editorial, galeria e superfície viva podem (e devem) ser mais curtas. Nunca encha linguiça para chegar num número.
+- Entre 8 e 14 telas é um bom tamanho para páginas de cinema; editorial, galeria e superfície viva podem (e devem) ser mais curtas. Nunca encha linguiça para chegar num número.
 
 ## 6. A conferência do sentimento (depois do verificador)
 1. Role a página do começo ao fim **sem olhar o BRIEF**.

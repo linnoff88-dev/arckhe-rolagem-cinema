@@ -1,17 +1,17 @@
 ---
-name: rolagem-carckhe
+name: rolagem-cinema
 description: >
   Cria sites em que a rolagem é o filme: a página vira linha do tempo (vídeo que anda com a mão,
   seções que ficam paradas enquanto o conteúdo muda, abertura em camadas com profundidade, trilhos
   laterais, cortinas, fundo que muda de cor). A pessoa escolhe ou pede estrutura, estilo, formato e
   gerador de imagem/vídeo (Agnes, Seedance, Kling, Veo, Codex, fotos próprias ou só código); quem tem
   dúvida recebe o cardápio com sugestões. Termina com verificação por navegador em desktop, celular
-  e movimento reduzido. Gatilhos: "site com rolagem", "scroll animado", "site carckhetográfico",
+  e movimento reduzido. Gatilhos: "site com rolagem", "scroll animado", "site cinematográfico",
   "página de produto que parece filme", "landing imersiva", "vídeo que anda com o scroll",
-  "hero em camadas", "parallax", "rolagem-carckhe", "meu site parece template".
+  "hero em camadas", "parallax", "rolagem-cinema", "meu site parece template".
 ---
 
-# rolagem-carckhe
+# rolagem-cinema
 
 A rolagem é o único controle que todo visitante já sabe usar. Esta skill trata a rolagem como linha do tempo: a mão é o controle do filme, a página tem texto de verdade por cima e cada seção se comporta de um jeito diferente, para a pessoa continuar descendo e descobrir o que a próxima faz.
 

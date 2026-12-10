@@ -2,7 +2,7 @@
 # Gera as imagens do exemplo Mata Funda pelo Codex (4 por vez). Uso interno do projeto.
 set -uo pipefail
 K=$(cd "$(dirname "$0")/.." && pwd)
-G="$K/skill/rolagem-carckhe/scripts/codex-imagem.sh"
+G="$K/skill/rolagem-cinema/scripts/codex-imagem.sh"
 B="$K/exemplos/mata-funda/ativos/brutos"
 export CODEX_HOME=${CODEX_HOME:-$HOME/.codex-2}
 E="Fotografia de natureza e produto de uma mesma sessão: luz de amanhecer vindo da esquerda, quente e suave, névoa baixa, sombras longas, verdes profundos e dourados naturais sem saturação exagerada, grão fino de filme 35mm, profundidade de campo de lente prime, clima calmo e úmido de mata atlântica no sul da Bahia."

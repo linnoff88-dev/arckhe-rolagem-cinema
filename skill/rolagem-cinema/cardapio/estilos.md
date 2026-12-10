@@ -8,7 +8,7 @@ O padrão é **fotográfico**. Ilustração, massinha ou 3D "fofo" só quando a 
 
 | Mundo | Luz e cor | Combina com | Frase de estilo para o gerador (comece daqui) |
 |---|---|---|---|
-| **Carckhe escuro** | pouca luz, uma fonte forte, sombras fundas | produto premium, bebida, tecnologia | "fotografia de carckhe em luz baixa, uma fonte de luz lateral dura, sombras profundas, preto que não é preto puro, grão fino" |
+| **Cinema escuro** | pouca luz, uma fonte forte, sombras fundas | produto premium, bebida, tecnologia | "fotografia de cinema em luz baixa, uma fonte de luz lateral dura, sombras profundas, preto que não é preto puro, grão fino" |
 | **Editorial claro** | muita luz, fundo claro, sombras suaves | moda, beleza, serviço, retrato de marca | "fotografia editorial de revista, luz difusa de janela grande, fundos claros, cores calmas, nitidez alta" |
 | **Documental natural** | luz do dia real, lugar de verdade | comida, origem, campo, artesanato | "fotografia documental com luz natural do lugar, sem retoque, texturas reais, câmera na altura dos olhos" |
 | **Luz dura gráfica** | sol a pino, sombras recortadas, cores chapadas | esporte, verão, marca jovem | "luz de sol dura ao meio-dia, sombras recortadas e geométricas, cores saturadas chapadas, céu limpo" |

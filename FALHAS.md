@@ -1,4 +1,4 @@
-# FALHAS — rolagem-carckhe
+# FALHAS — rolagem-cinema
 
 | data | o que quebrou | menor correção | tipo |
 |---|---|---|---|
