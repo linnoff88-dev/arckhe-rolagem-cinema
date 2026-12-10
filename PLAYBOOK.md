@@ -1,4 +1,4 @@
-# PLAYBOOK — rolagem-cinema
+# PLAYBOOK — rolagem-carckhe
 
 Da pasta vazia a um site em que a rolagem é o filme, verificado em desktop, celular e movimento reduzido.
 
@@ -40,7 +40,7 @@ flowchart LR
 
 ```
 meu-kit/
-  skill/rolagem-cinema/
+  skill/rolagem-carckhe/
     SKILL.md                  roteiro que o agente segue (5 passos + regras duras)
     package.json              dependências do verificador (playwright-core, pngjs)
     cardapio/
@@ -73,21 +73,21 @@ meu-kit/
 
 Quem faz: 🧠 você · ⚙️ um script do kit · 🤖 o agente (Claude Code ou Codex).
 
-Termos: **bloco** = cada `<section data-rc="…">` da página; **cena** = bloco que prende a tela enquanto a rolagem conduz o que acontece dentro; **palco** = a área de uma tela (`.rc-palco`) onde a cena acontece. **Efeito assinatura** = um movimento inventado só para este site (o SKILL.md, passo 2, explica). **Folha de contato** = a imagem `folha.png` que o verificador grava com uma foto da página em cada posição da rolagem. **GOP 6** = um quadro-chave a cada 6, o que deixa o vídeo pular para qualquer ponto sem engasgar. **Range** = pedido de um pedaço do arquivo, que o navegador usa para avançar o vídeo. `data-rc-*` e as variáveis `--p --q --v` estão em `skill/rolagem-cinema/cardapio/efeitos.md`.
+Termos: **bloco** = cada `<section data-rc="…">` da página; **cena** = bloco que prende a tela enquanto a rolagem conduz o que acontece dentro; **palco** = a área de uma tela (`.rc-palco`) onde a cena acontece. **Efeito assinatura** = um movimento inventado só para este site (o SKILL.md, passo 2, explica). **Folha de contato** = a imagem `folha.png` que o verificador grava com uma foto da página em cada posição da rolagem. **GOP 6** = um quadro-chave a cada 6, o que deixa o vídeo pular para qualquer ponto sem engasgar. **Range** = pedido de um pedaço do arquivo, que o navegador usa para avançar o vídeo. `data-rc-*` e as variáveis `--p --q --v` estão em `skill/rolagem-carckhe/cardapio/efeitos.md`.
 
 ### Passo 1 — Pegar o kit
 **Objetivo:** ter a pasta da skill na máquina. **Quem:** 🧠
 ```bash
-git clone https://github.com/inematds/rolagem-cinema.git ~/projetos/rolagem-cinema
-mkdir -p ~/meu-kit && cp -r ~/projetos/rolagem-cinema/skill ~/meu-kit/
+git clone https://github.com/linnoff88-dev/rolagem-carckhe.git ~/projetos/rolagem-carckhe
+mkdir -p ~/meu-kit && cp -r ~/projetos/rolagem-carckhe/skill ~/meu-kit/
 ```
-Para o agente usar como skill: Claude Code → `cp -r ~/meu-kit/skill/rolagem-cinema ~/.claude/skills/`; Codex → `.agents/skills/` do seu projeto.
-**Conferência:** `ls ~/meu-kit/skill/rolagem-cinema/scripts` → `codex-imagem.sh codificar.sh escolher.mjs foto-em-filme.sh impressao.mjs servir.mjs verificar.mjs`
+Para o agente usar como skill: Claude Code → `cp -r ~/meu-kit/skill/rolagem-carckhe ~/.claude/skills/`; Codex → `.agents/skills/` do seu projeto.
+**Conferência:** `ls ~/meu-kit/skill/rolagem-carckhe/scripts` → `codex-imagem.sh codificar.sh escolher.mjs foto-em-filme.sh impressao.mjs servir.mjs verificar.mjs`
 
 ### Passo 2 — Instalar o verificador
 **Objetivo:** as duas dependências do `verificar.mjs`. **Quem:** ⚙️
 ```bash
-cd ~/meu-kit/skill/rolagem-cinema && npm install
+cd ~/meu-kit/skill/rolagem-carckhe && npm install
 ```
 Sem Chromium na máquina: `npx playwright-core install chromium`.
 **Conferência:** `ls node_modules` → `playwright-core  pngjs`; e `ls ~/.cache/ms-playwright` mostra uma pasta `chromium*` (se não, rode o `install chromium` acima; o Chrome da máquina também serve, com `--chrome <caminho>`)
@@ -96,7 +96,7 @@ Sem Chromium na máquina: `npx playwright-core install chromium`.
 **Objetivo:** decidir o que é, para quem, a ação, o pico, a estrutura, o estilo e o gerador. **Quem:** 🧠 (ou 🤖)
 No terminal, com menus numerados (enter = sugestão):
 ```bash
-cd ~/meu-kit && node skill/rolagem-cinema/scripts/escolher.mjs --pasta sites
+cd ~/meu-kit && node skill/rolagem-carckhe/scripts/escolher.mjs --pasta sites
 ```
 Sem perguntar (respostas num arquivo):
 ```bash
@@ -106,11 +106,11 @@ cat > resp.json <<'EOF'
  "estetica":"editorial","vibe":"manhã fria, farinha no ar","momento":"a massa crescendo enquanto a cidade dorme",
  "nunca":"o pão assa conforme você rola","gerador":"minhas","ativos":"fotos do forno","nome":"padaria-lenta"}
 EOF
-node skill/rolagem-cinema/scripts/escolher.mjs --respostas resp.json --pasta sites
+node skill/rolagem-carckhe/scripts/escolher.mjs --respostas resp.json --pasta sites
 ```
 Pelo agente, o prompt:
 ```text
-Use a skill rolagem-cinema. Quero um site com rolagem para <o que é>, para <quem>.
+Use a skill rolagem-carckhe. Quero um site com rolagem para <o que é>, para <quem>.
 A ação no fim é <texto do botão>. Estou em dúvida sobre estrutura e estilo: me mostre o cardápio
 com a sua sugestão. Imagens: <meu gerador | minhas fotos | só código>.
 ```
@@ -120,17 +120,17 @@ com a sua sugestão. Imagens: <meu gerador | minhas fotos | só código>.
 **Objetivo:** completar o `BRIEF.md` (jornada, curva de sentimento, pico, "é o site onde…") e os campos `(a decidir)` do `plano.json`. **Quem:** 🤖 (ou 🧠 seguindo `regras/sentimento.md` e `cardapio/estruturas.md`)
 Prompt:
 ```text
-Leia sites/padaria-lenta/BRIEF.md. Siga os passos 1 e 2 do SKILL.md da rolagem-cinema:
+Leia sites/padaria-lenta/BRIEF.md. Siga os passos 1 e 2 do SKILL.md da rolagem-carckhe:
 escreva a jornada, a curva de sentimento com o pico, invente o efeito assinatura e preencha
 navegacao, abertura, sequencia, fecho, assinatura e estilo.fontes no plano.json
-(os plano.json de ~/projetos/rolagem-cinema/exemplos/*/ mostram como preencher). Não rode a trava ainda: ela é o Passo 5.
+(os plano.json de ~/projetos/rolagem-carckhe/exemplos/*/ mostram como preencher). Não rode a trava ainda: ela é o Passo 5.
 ```
 **Conferência:** `grep -c "a decidir" sites/padaria-lenta/BRIEF.md sites/padaria-lenta/plano.json` → `…BRIEF.md:0` e `…plano.json:0` (BRIEFs criados antes desta versão: `grep -v "^>" BRIEF.md | grep -c "a decidir"`)
 
 ### Passo 5 — Trava contra repetição
 **Objetivo:** garantir que o site novo não é o anterior com outra cor. **Quem:** ⚙️
 ```bash
-node skill/rolagem-cinema/scripts/impressao.mjs --plano sites/padaria-lenta/plano.json --registro impressoes.json
+node skill/rolagem-carckhe/scripts/impressao.mjs --plano sites/padaria-lenta/plano.json --registro impressoes.json
 ```
 **Conferência:** última linha → `passa` (primeiro site: `registro sem outros sites: primeiro site passa direto`). Com `não passa`, mude o plano nas dimensões listadas.
 
@@ -139,16 +139,16 @@ node skill/rolagem-cinema/scripts/impressao.mjs --plano sites/padaria-lenta/plan
 Pelo Codex (uma imagem; `sim` pede transparência):
 ```bash
 E="fotografia documental com luz natural do lugar, sem retoque, texturas reais"
-bash skill/rolagem-cinema/scripts/codex-imagem.sh sites/padaria-lenta/ativos/brutos/forno.png 16:9 nao "$E" "forno de lenha aceso de madrugada, pães crescendo em cestos de vime"
+bash skill/rolagem-carckhe/scripts/codex-imagem.sh sites/padaria-lenta/ativos/brutos/forno.png 16:9 nao "$E" "forno de lenha aceso de madrugada, pães crescendo em cestos de vime"
 ```
 Sem gerador de vídeo, a partir de uma foto sua:
 ```bash
-bash skill/rolagem-cinema/scripts/foto-em-filme.sh minha-foto.jpg bruto.mp4 aproxima 8
+bash skill/rolagem-carckhe/scripts/foto-em-filme.sh minha-foto.jpg bruto.mp4 aproxima 8
 ```
 Qualquer vídeo (gerado ou seu) passa pelo codificador:
 ```bash
-bash skill/rolagem-cinema/scripts/codificar.sh bruto.mp4 sites/padaria-lenta/ativos/filme.mp4 desktop
-bash skill/rolagem-cinema/scripts/codificar.sh bruto.mp4 sites/padaria-lenta/ativos/filme-celular.mp4 celular
+bash skill/rolagem-carckhe/scripts/codificar.sh bruto.mp4 sites/padaria-lenta/ativos/filme.mp4 desktop
+bash skill/rolagem-carckhe/scripts/codificar.sh bruto.mp4 sites/padaria-lenta/ativos/filme-celular.mp4 celular
 ```
 **Conferência:** `codificar.sh` imprime `ok: …webm` e `ok: …mp4  8.000000s  … KB`; a imagem com transparência passa na checagem de alfa do `codex-imagem.sh` (`ok: …`).
 
@@ -178,7 +178,7 @@ Trecho que importa (o motor lê atributos e escreve variáveis; o movimento é o
 ```
 Prompt:
 ```text
-Siga os passos 3 e 4 do SKILL.md da rolagem-cinema para sites/padaria-lenta: leia regras/acabamento.md
+Siga os passos 3 e 4 do SKILL.md da rolagem-carckhe para sites/padaria-lenta: leia regras/acabamento.md
 antes do CSS, troque a página modelo pela estrutura e pelo roteiro de efeitos do BRIEF, implemente o efeito
 assinatura no código da página (não no motor) e faça a composição própria para celular.
 ```
@@ -189,9 +189,9 @@ Sem gerador, o poster sai da sua própria foto: `python3 -c "from PIL import Ima
 **Objetivo:** pegar o que só aparece entre duas posições da rolagem. **Quem:** ⚙️
 ```bash
 P=4600; while ss -ltn | grep -q ":$P "; do P=$((P+1)); done; echo "usando a porta $P"   # no macOS: troque ss -ltn por lsof -i :$P
-node skill/rolagem-cinema/scripts/servir.mjs --raiz sites/padaria-lenta --porta $P &
+node skill/rolagem-carckhe/scripts/servir.mjs --raiz sites/padaria-lenta --porta $P &
 sleep 1
-V=skill/rolagem-cinema/scripts/verificar.mjs
+V=skill/rolagem-carckhe/scripts/verificar.mjs
 node $V --url http://127.0.0.1:$P/ --saida sites/padaria-lenta/conferencia/desktop
 node $V --url http://127.0.0.1:$P/ --saida sites/padaria-lenta/conferencia/celular --largura 390 --altura 844
 node $V --url http://127.0.0.1:$P/ --saida sites/padaria-lenta/conferencia/sem-movimento --sem-movimento
@@ -208,7 +208,7 @@ Abra as três `conferencia/*/folha.png`. Procure objeto cortado, camadas desenco
 **Objetivo:** pôr no ar e travar o próximo site contra este. **Quem:** 🧠
 Suba a pasta do site em qualquer hospedagem estática (GitHub Pages, Netlify, Cloudflare Pages). Copie `motor/` junto. Depois:
 ```bash
-node skill/rolagem-cinema/scripts/impressao.mjs --plano sites/padaria-lenta/plano.json --registro impressoes.json --registrar
+node skill/rolagem-carckhe/scripts/impressao.mjs --plano sites/padaria-lenta/plano.json --registro impressoes.json --registrar
 ```
 **Conferência:** `registrado em …/impressoes.json`; `impressao.mjs --listar --registro impressoes.json` mostra o site.
 

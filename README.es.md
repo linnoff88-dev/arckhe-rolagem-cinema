@@ -1,6 +1,6 @@
-# 🎬 rolagem-cinema
+# 🎬 rolagem-carckhe
 
-[![Rolagem Cinema](guia/assets/banner-es.jpg)](https://inematds.github.io/rolagem-cinema/guia/es/)
+[![Rolagem Carckhe](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-rolagem-carckhe/rolagem-carckhe/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -17,12 +17,12 @@ Incluye una **skill** para Claude Code y Codex (las instrucciones que sigue el a
 Abre Claude Code o Codex en una carpeta vacía y pega lo siguiente.
 
 ```text
-Lee el repositorio https://github.com/inematds/rolagem-cinema (el README y la carpeta skill/rolagem-cinema, empezando por SKILL.md) y sigue la skill rolagem-cinema para crear un sitio para mí. Respóndeme en español. Empieza con una conversación inicial: pregúntame de qué trata el sitio, a quién va dirigido, qué acción debe realizar la persona al final y qué momento debería recordar. Si te digo que no sé qué estilo quiero, muéstrame el menú (formatos, estructuras, estilos visuales y posibles fuentes de imágenes) y dime qué me sugieres y por qué, con palabras sencillas. No generes imágenes, no gastes créditos en ningún generador ni instales nada hasta que te dé el visto bueno. Al final, ejecuta la prueba en escritorio, en móvil y sin movimiento, muéstrame las hojas de contacto y dime qué quedó verificado y qué quedó pendiente.
+Lee el repositorio https://github.com/linnoff88-dev/rolagem-carckhe (el README y la carpeta skill/rolagem-carckhe, empezando por SKILL.md) y sigue la skill rolagem-carckhe para crear un sitio para mí. Respóndeme en español. Empieza con una conversación inicial: pregúntame de qué trata el sitio, a quién va dirigido, qué acción debe realizar la persona al final y qué momento debería recordar. Si te digo que no sé qué estilo quiero, muéstrame el menú (formatos, estructuras, estilos visuales y posibles fuentes de imágenes) y dime qué me sugieres y por qué, con palabras sencillas. No generes imágenes, no gastes créditos en ningún generador ni instales nada hasta que te dé el visto bueno. Al final, ejecuta la prueba en escritorio, en móvil y sin movimiento, muéstrame las hojas de contacto y dime qué quedó verificado y qué quedó pendiente.
 ```
 
 ## 📖 Guía de uso
 
-Guía completa con página de presentación y pasos detallados en **https://inematds.github.io/rolagem-cinema/guia/es/**
+Guía completa con página de presentación y pasos detallados en **https://linnoff88-dev.github.io/arckhe-rolagem-carckhe/rolagem-carckhe/guia/es/**
 
 <!-- VIDEO: el video explicativo del proyecto se insertará aquí cuando se publique -->
 
@@ -30,10 +30,10 @@ Guía completa con página de presentación y pasos detallados en **https://inem
 
 | Ejemplo | Estructura | Recursos multimedia | Abrir |
 |---|---|---|---|
-| **Pausa** | cartel tipográfico | solo texto | [exemplos/pausa](https://inematds.github.io/rolagem-cinema/exemplos/pausa/) |
-| **Fecha Mês** | escenario dividido | interfaz funcional con datos de ejemplo | [exemplos/fecha-mes](https://inematds.github.io/rolagem-cinema/exemplos/fecha-mes/) |
-| **Mata Funda** | película continua | imágenes de Codex, video de Agnes | [exemplos/mata-funda](https://inematds.github.io/rolagem-cinema/exemplos/mata-funda/) |
-| **Ateliê Norte** | galería / catálogo | imágenes de Codex; hecho por un agente nuevo solo con el kit, como prueba | [exemplos/atelie-norte](https://inematds.github.io/rolagem-cinema/exemplos/atelie-norte/) |
+| **Pausa** | cartel tipográfico | solo texto | [exemplos/pausa](https://linnoff88-dev.github.io/arckhe-rolagem-carckhe/rolagem-carckhe/exemplos/pausa/) |
+| **Fecha Mês** | escenario dividido | interfaz funcional con datos de ejemplo | [exemplos/fecha-mes](https://linnoff88-dev.github.io/arckhe-rolagem-carckhe/rolagem-carckhe/exemplos/fecha-mes/) |
+| **Mata Funda** | película continua | imágenes de Codex, video de Agnes | [exemplos/mata-funda](https://linnoff88-dev.github.io/arckhe-rolagem-carckhe/rolagem-carckhe/exemplos/mata-funda/) |
+| **Ateliê Norte** | galería / catálogo | imágenes de Codex; hecho por un agente nuevo solo con el kit, como prueba | [exemplos/atelie-norte](https://linnoff88-dev.github.io/arckhe-rolagem-carckhe/rolagem-carckhe/exemplos/atelie-norte/) |
 
 Todos son marcas ficticias. Cada ejemplo tiene un efecto distintivo. En Pausa, el ruido se detiene cuando aparece la palabra. En Fecha Mês, el divisor sigue el desplazamiento y se puede arrastrar. En Mata Funda, el fruto se abre y se convierte en chocolate.
 
@@ -52,7 +52,7 @@ Aquí encontrarás los componentes técnicos que usa la IA. Para montar el kit d
 | **Estilos visuales** | cine oscuro · editorial claro · documental · luz dura · macro · arquitectónico · nocturno · dibujo técnico · sin imágenes |
 | **Generadores** | solo código · tus fotos · Codex · Agnes · Seedance · Kling · Veo · otro (con el mismo contrato) |
 
-Más detalles en [`skill/rolagem-cinema/cardapio/`](skill/rolagem-cinema/cardapio/).
+Más detalles en [`skill/rolagem-carckhe/cardapio/`](skill/rolagem-carckhe/cardapio/).
 
 ## El proceso, de principio a fin
 
@@ -60,8 +60,8 @@ Quién interviene en cada paso — 🧠 tú conversando con el agente · ⚙️ 
 
 | # | Paso | Comando | Quién |
 |---|---|---|---|
-| 1 | Instalar la skill | copia `skill/rolagem-cinema/` a `~/.claude/skills/` (Claude Code) o `.agents/skills/` (Codex) | 🧠 |
-| 2 | Instalar el verificador (una sola vez) | `cd skill/rolagem-cinema && npm install` | ⚙️ |
+| 1 | Instalar la skill | copia `skill/rolagem-carckhe/` a `~/.claude/skills/` (Claude Code) o `.agents/skills/` (Codex) | 🧠 |
+| 2 | Instalar el verificador (una sola vez) | `cd skill/rolagem-carckhe && npm install` | ⚙️ |
 | 3 | Conversación inicial sobre el sitio, el público, la acción final y el momento que debe quedar en la memoria. Si hay dudas, el agente muestra el menú. | dile al agente «quiero un sitio con desplazamiento para …» o ejecuta `node scripts/escolher.mjs` | 🧠 |
 | 4 | Recorrido, estructura, efecto distintivo, evolución emocional y guion de efectos | el agente los escribe en `BRIEF.md` y `plano.json` | 🤖 |
 | 5 | Control de repetición (4 de 6 aspectos deben diferir de cada sitio anterior) | `node scripts/impressao.mjs --plano <site>/plano.json --registro impressoes.json` | ⚙️ |
@@ -74,7 +74,7 @@ Quién interviene en cada paso — 🧠 tú conversando con el agente · ⚙️ 
 ## Estructura del repositorio
 
 ```
-skill/rolagem-cinema/
+skill/rolagem-carckhe/
   SKILL.md                 el guion que sigue el agente
   cardapio/                estructuras, efectos, estilos, formatos, generadores (+ cardapio.json)
   regras/                  acabado y efecto emocional
@@ -95,7 +95,7 @@ PLAYBOOK.md                de la carpeta vacía al kit en funcionamiento (en por
 
 ## Licencia
 
-MIT. Creado por [INEMA.CLUB](https://inema.club).
+MIT. Creado por [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-rolagem-cinema).
 
 ## Aprendizaje continuo
 

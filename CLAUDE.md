@@ -1,12 +1,12 @@
-# CLAUDE.md — rolagem-cinema
+# CLAUDE.md — rolagem-carckhe
 
-Kit INEMA para criar sites em que a rolagem é o filme: motor próprio (`skill/rolagem-cinema/motor/`), skill com cardápio de estruturas, estilos, formatos e geradores, verificador por navegador, exemplos e guia PT/EN/ES.
+Kit ARCKHÉ AI para criar sites em que a rolagem é o filme: motor próprio (`skill/rolagem-carckhe/motor/`), skill com cardápio de estruturas, estilos, formatos e geradores, verificador por navegador, exemplos e guia PT/EN/ES.
 
 ## Regras do projeto
 - **Sem fonte (Nei, 08/12/2026):** nenhuma menção ao repositório, autor ou sites que inspiraram o kit. Nada copiado: motor, scripts e textos são nossos. Antes do push: `grep -riEf .fonte-proibida.txt . --exclude-dir=node_modules --exclude-dir=.git --exclude=.fonte-proibida.txt` tem de sair vazio (a lista fica fora do git, de propósito). `longrun/`, `handoffs/` e logs do Codex são locais (gitignore).
 - **Gerador livre:** o kit não prende a um gerador. Agnes, Seedance, Kling, Veo, Codex image_gen, fotos próprias ou só código; a pessoa escolhe ou pede estilo/formato.
-- **Publicação:** portal inema.club + tópico no INEMA.VIBE (pedido do Nei em 08/12/2026).
-- Autor dos commits: `inematds <inematds@gmail.com>`.
+- **Publicação:** portal https://linnoff88-dev.github.io/arckhe-rolagem-cinema + tópico no ARCKHÉ AI.VIBE (pedido do Nei em 08/12/2026).
+- Autor dos commits: `linnoff88-dev <linnoff88-dev@gmail.com>`.
 - Acompanhamento: `longrun/2026-12-08-kit/` (goal, state, canal).
 
 ## Self-learning

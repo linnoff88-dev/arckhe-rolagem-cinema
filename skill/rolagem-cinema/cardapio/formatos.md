@@ -4,7 +4,7 @@ Se a pessoa não sabe dizer "estrutura" ou "estilo", ela sabe dizer **o que quer
 
 | Formato | Estrutura sugerida | Estilo sugerido | Ativos | Tamanho |
 |---|---|---|---|---|
-| **Página de produto físico** (bebida, comida, objeto) | Filme contínuo | Cinema escuro ou documental | 1 fundo + objeto recortado + primeiro plano; 1 vídeo; 3 fotos de variação | 10–14 telas |
+| **Página de produto físico** (bebida, comida, objeto) | Filme contínuo | Carckhe escuro ou documental | 1 fundo + objeto recortado + primeiro plano; 1 vídeo; 3 fotos de variação | 10–14 telas |
 | **Lançamento de app ou software** | Superfície viva | Desenho técnico ou denso | nenhuma foto: a interface funcionando | 6–9 telas |
 | **Serviço / consultoria** | Palco dividido (sem você × com você) | Editorial claro | 0–2 imagens | 7–9 telas |
 | **Manifesto / marca com uma frase** | Pôster tipográfico | Brutalista ou premium mínimo | nenhum | 8–10 telas |
@@ -24,7 +24,7 @@ Se a pessoa não sabe dizer "estrutura" ou "estilo", ela sabe dizer **o que quer
 - **Vertical (celular primeiro)**: para campanhas que vão sair de link em rede social: comece pela composição de 390 px e trate o desktop como adaptação.
 
 ## Pedidos que a skill entende
-- "quero um site de produto para minha cerveja, estilo cinema escuro"
+- "quero um site de produto para minha cerveja, estilo carckhe escuro"
 - "faz no formato manifesto, só tipografia"
 - "quero comparar o jeito antigo com o meu serviço"
 - "não sei, me mostra as opções" → a skill mostra este cardápio e os exemplos do kit

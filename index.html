@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>arckhe-rolagem-cinema — ARCKHÉ AI</title>
+<link rel="icon" href="https://linnoff88-dev.github.io/arckhe-rolagem-cinema/capa/favicon.ico" type="image/x-icon">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Sora,'Segoe UI',system-ui,sans-serif;background:#0a0a14;color:#e8e6e0;min-height:100vh;line-height:1.6}
+.hero{background:radial-gradient(ellipse at 30% 20%,#1a1a2e 0%,#0a0a14 70%);padding:3rem 1.5rem;text-align:center;border-bottom:1px solid #26263a}
+.hero h1{font-size:2.3rem;background:linear-gradient(135deg,#6C67BD,#697B93);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.hero p{color:#AA85B1;margin:1rem auto;max-width:700px}
+.nav{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap;padding:1rem}
+.nav a{color:#697B93;text-decoration:none;padding:.5rem 1rem;border:1px solid #26263a;border-radius:8px}
+.nav a:hover{border-color:#6C67BD;color:#6C67BD}
+.wrap{max-width:860px;margin:0 auto;padding:2rem 1.5rem}
+.wrap h2{color:#6C67BD;font-size:1.3rem;margin:1.8rem 0 .8rem;border-bottom:1px solid #26263a;padding-bottom:.4rem}
+.wrap h3{color:#AA85B1;font-size:1.05rem;margin:1rem 0 .5rem}
+.wrap p{margin:.8rem 0}
+.wrap strong{color:#AA85B1}
+.wrap a{color:#697B93}
+.wrap ul,.wrap ol{margin:.8rem 0 .8rem 1.3rem}
+.wrap li{margin:.4rem 0}
+pre{background:#14141f;border:1px solid #26263a;border-radius:8px;padding:1rem;overflow-x:auto;margin:1rem 0;font-size:.85rem;color:#d8b4fe}
+code{background:#1a1a2e;padding:.1rem .3rem;border-radius:4px;color:#AA85B1;font-size:.9em}
+table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.88rem}
+th{background:#14141f;color:#6C67BD;text-align:left;padding:.6rem;border:1px solid #26263a}
+td{padding:.6rem;border:1px solid #26263a;color:#c7c2d0}
+img{max-width:100%;height:auto;border-radius:8px;margin:1rem 0}
+.rodape{text-align:center;padding:2rem;color:#6b6880;font-size:.85rem}
+.rodape a{color:#697B93}
+</style>
+</head>
+<body>
+<div class="hero"><h1>arckhe-rolagem-cinema</h1><p>🇧🇷 Português · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)</p></div>
+<div class="nav"><a href="https://linnoff88-dev.github.io/arckhe-rolagem-cinema/">Início</a><a href="https://linnoff88-dev.github.io/arckhe-rolagem-cinema/guia/">Guia</a></div>
+<div class="wrap">
+<h1>🎬 rolagem-carckhe</h1>
+<p><a href="capa/capa.png">![Rolagem Carckhe</a>](https://linnoff88-dev.github.io/arckhe-rolagem-carckhe/rolagem-carckhe/guia/)</p>
+<p><strong>🇧🇷 Português · 🇺🇸 <a href="https://github.com/linnoff88-dev/arckhe-rolagem-cinema/blob/main/README.en.md" target="_blank" rel="noopener">English</a> · 🇪🇸 <a href="https://github.com/linnoff88-dev/arckhe-rolagem-cinema/blob/main/README.es.md" target="_blank" rel="noopener">Español</a></strong></p>
+<p>🔧 <strong>Construir do zero:</strong> <a href="https://github.com/linnoff88-dev/arckhe-rolagem-cinema/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">PLAYBOOK.md</a> (da pasta vazia ao site verificado)</p>
+<h2>O que é</h2>
+<p>Um kit para criar <strong>sites em que a rolagem é o filme</strong>. A pessoa rola e o vídeo anda junto, a abertura ganha profundidade em camadas, seções ficam paradas enquanto o conteúdo muda, faixas correm para o lado, cortinas revelam, o fundo muda de cor. Tudo isso com HTML de verdade por cima e uma verificação automática que rola a página inteira procurando defeitos.</p>
+<p>É uma <strong>skill</strong> para Claude Code e Codex (as instruções que o agente segue) mais um <strong>motor</strong> próprio em JavaScript puro, sem dependências. Quem tem dúvida escolhe num <strong>cardápio</strong> de estruturas, estilos, formatos e geradores; quem já sabe pede direto ("site de produto, carckhe escuro, vídeo pela Agnes").</p>
+<h2>Comece por aqui: cole este pedido na sua IA</h2>
+<p>Abra o Claude Code ou o Codex numa pasta vazia e cole:</p>
+<pre>
+Leia o repositório https://github.com/linnoff88-dev/rolagem-carckhe (o README e a pasta skill/rolagem-carckhe, começando pelo SKILL.md) e siga a skill rolagem-carckhe para fazer um site para mim. Comece pela conversa de começo: me pergunte o que é, para quem, qual a ação no fim e o momento que a pessoa deve lembrar. Se eu disser que não sei o estilo, me mostre o cardápio (formatos, estruturas, estilos visuais e de onde podem vir as imagens) com a sua sugestão e o porquê, em linguagem simples. Não gere imagem, não gaste crédito em nenhum gerador e não instale nada antes do meu sim. No fim, rode o teste no computador, no celular e sem movimento, me mostre as folhas e me diga o que foi e o que não foi verificado.
+</pre>
+<h2>📖 Guia de uso</h2>
+<p>Guia completo (landing + passo a passo): <strong>https://linnoff88-dev.github.io/arckhe-rolagem-carckhe/rolagem-carckhe/guia/</strong></p>
+<p><!-- VIDEO: explicavideo do projeto entra aqui quando publicado --></p>
+<h2>Exemplos prontos</h2>
+<table>
+<tr><th>Exemplo</th><th>Estrutura</th><th>Mídia</th><th>Abrir</th></tr>
+<tr><th>**Pausa**</th><th>pôster tipográfico</th><th>nenhuma: só letra</th><th>[exemplos/pausa](https://linnoff88-dev.github.io/arckhe-rolagem-carckhe/rolagem-carckhe/exemplos/pausa/)</th></tr>
+<tr><th>**Fecha Mês**</th><th>palco dividido</th><th>nenhuma: interface que funciona sobre dados de exemplo</th><th>[exemplos/fecha-mes](https://linnoff88-dev.github.io/arckhe-rolagem-carckhe/rolagem-carckhe/exemplos/fecha-mes/)</th></tr>
+<tr><th>**Mata Funda**</th><th>filme contínuo</th><th>imagens do Codex, vídeo da Agnes</th><th>[exemplos/mata-funda](https://linnoff88-dev.github.io/arckhe-rolagem-carckhe/rolagem-carckhe/exemplos/mata-funda/)</th></tr>
+<tr><th>**Ateliê Norte**</th><th>galeria / catálogo</th><th>imagens do Codex; feito por um agente novo só com o kit, como teste</th><th>[exemplos/atelie-norte](https://linnoff88-dev.github.io/arckhe-rolagem-carckhe/rolagem-carckhe/exemplos/atelie-norte/)</th></tr>
+</table>
+<p>Todos são marcas fictícias. Cada um tem um efeito assinatura que só ele tem: o barulho que congela quando a palavra chega (Pausa), o divisor que segue a rolagem e pode ser arrastado (Fecha Mês), o fruto que abre e vira chocolate (Mata Funda).</p>
+<p>---</p>
+<h2>Instalação técnica</h2>
+<p>Tudo abaixo é a parte técnica: o que a IA usa por baixo. Para montar do zero, passo a passo, veja o <a href="https://github.com/linnoff88-dev/arckhe-rolagem-cinema/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">PLAYBOOK.md</a>.</p>
+<h2>O cardápio</h2>
+<table>
+<tr><th>Cardápio</th><th>Opções</th></tr>
+<tr><th>**Estruturas**</th><th>filme contínuo · editorial em capítulos · superfície viva · mundo contínuo · pôster tipográfico · galeria/catálogo · palco dividido · corte rítmico</th></tr>
+<tr><th>**Formatos**</th><th>produto físico · app/software · serviço · manifesto · portfólio · cardápio · história de origem · viagem/processo · evento · comparação · curso · página pessoal</th></tr>
+<tr><th>**Mundos visuais**</th><th>carckhe escuro · editorial claro · documental · luz dura · macro · arquitetônico · noturno · desenho técnico · sem imagem</th></tr>
+<tr><th>**Geradores**</th><th>só código · suas fotos · Codex · Agnes · Seedance · Kling · Veo · outro (mesmo contrato)</th></tr>
+</table>
+<p>Detalhes em <a href="skill/rolagem-carckhe/cardapio/"><code>skill/rolagem-carckhe/cardapio/</code></a>.</p>
+<h2>O processo, do início ao fim</h2>
+<p>Quem faz: 🧠 você conversando com o agente · ⚙️ script · 🤖 o agente sozinho</p>
+<table>
+<tr><th>#</th><th>Passo</th><th>Comando</th><th>Quem</th></tr>
+<tr><th>1</th><th>Instalar a skill</th><th>copie `skill/rolagem-carckhe/` para `~/.claude/skills/` (Claude Code) ou `.agents/skills/` (Codex)</th><th>🧠</th></tr>
+<tr><th>2</th><th>Instalar o verificador (uma vez)</th><th>`cd skill/rolagem-carckhe &amp;&amp; npm install`</th><th>⚙️</th></tr>
+<tr><th>3</th><th>Conversa de começo: o que é, para quem, a ação, o momento para lembrar; quem tem dúvida recebe o cardápio</th><th>peça ao agente &quot;quero um site com rolagem para …&quot; ou rode `node scripts/escolher.mjs`</th><th>🧠</th></tr>
+<tr><th>4</th><th>Jornada, estrutura, efeito assinatura, curva de sentimento e roteiro de efeitos</th><th>o agente escreve no `BRIEF.md` e no `plano.json`</th><th>🤖</th></tr>
+<tr><th>5</th><th>Trava contra repetição (4 de 6 diferentes de cada site já feito)</th><th>`node scripts/impressao.mjs --plano &lt;site&gt;/plano.json --registro impressoes.json`</th><th>⚙️</th></tr>
+<tr><th>6</th><th>Imagens e vídeos com o gerador escolhido</th><th>`codex-imagem.sh`, o gerador da sua escolha, ou `foto-em-filme.sh`; depois `codificar.sh`</th><th>🤖 / ⚙️</th></tr>
+<tr><th>7</th><th>Página HTML sobre o motor</th><th>`index.html` + `motor/`</th><th>🤖</th></tr>
+<tr><th>8</th><th>Verificação em desktop, celular e sem movimento</th><th>`node scripts/verificar.mjs --url … [--largura 390 --altura 844] [--sem-movimento]`</th><th>⚙️</th></tr>
+<tr><th>9</th><th>Olhar a folha de contato e conferir o sentimento</th><th>abrir `conferencia/*/folha.png`</th><th>🧠 / 🤖</th></tr>
+<tr><th>10</th><th>Registrar o site na trava e publicar</th><th>`impressao.mjs --registrar`; subir a pasta em qualquer hospedagem estática</th><th>🧠</th></tr>
+</table>
+<h2>Estrutura do repositório</h2>
+<pre>
+skill/rolagem-carckhe/
+  SKILL.md                 o roteiro que o agente segue
+  cardapio/                estruturas, efeitos, estilos, formatos, geradores (+ cardapio.json)
+  regras/                  acabamento e sentimento
+  motor/rolagem.js|css     o motor (data-rc-*, variáveis --p --q --v)
+  modelos/pagina.html      página de partida
+  scripts/                 escolher, impressao, servir, verificar, codificar, codex-imagem, foto-em-filme
+exemplos/                  pausa, fecha-mes, mata-funda (+ impressoes.json)
+guia/                      guia de uso (PT/EN/ES)
+PLAYBOOK.md                da pasta vazia ao kit funcionando
+</pre>
+<h2>Requisitos</h2>
+<ul>
+<li>Node 18 ou mais novo.</li>
+<li><code>ffmpeg</code> para vídeo (<code>codificar.sh</code>, <code>foto-em-filme.sh</code>).</li>
+<li>Um navegador Chromium para o verificador (o <code>npm install</code> traz o controlador; se não houver Chromium na máquina, rode <code>npx playwright-core install chromium</code>).</li>
+<li>Gerador de imagem/vídeo é opcional.</li>
+</ul>
+<h2>Licença</h2>
+<p>MIT. Feito pelo <a href="https://linnoff88-dev.github.io/arckhe-rolagem-cinema">ARCKHÉ AI</a>.</p>
+<h2>Self-learning</h2>
+<p>Quando um agente errar ou for corrigido neste projeto, a lição entra em uma linha no topo de <a href="https://github.com/linnoff88-dev/arckhe-rolagem-cinema/blob/main/LESSONS.md" target="_blank" rel="noopener"><code>LESSONS.md</code></a>.</p>
+</div>
+<div class="rodape">ARCKHÉ AI · <a href="https://github.com/linnoff88-dev/arckhe-rolagem-cinema">arckhe-rolagem-cinema</a></div>
+</body>
+</html>

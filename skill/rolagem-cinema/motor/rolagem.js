@@ -1,5 +1,5 @@
 /*!
- * rolagem.js — motor do kit rolagem-cinema (INEMA.CLUB, licença MIT)
+ * rolagem.js — motor do kit rolagem-carckhe (ARCKHÉ AI, licença MIT)
  *
  * A rolagem vira linha do tempo. O motor não cria a página: ele lê atributos
  * data-rc-* do seu HTML e escreve variáveis CSS (--p, --q, --v, --mx, --my)

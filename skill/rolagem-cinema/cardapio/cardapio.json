@@ -10,7 +10,7 @@
     { "id": "corte-ritmico", "nome": "Corte rítmico", "serve": "moda de rua, esporte, evento, música, bebida", "sensacao": "um corte por segundo", "exemplo": null, "midia": "alta" }
   ],
   "formatos": [
-    { "id": "produto", "nome": "Página de produto físico", "estrutura": "filme-continuo", "mundo": "cinema-escuro" },
+    { "id": "produto", "nome": "Página de produto físico", "estrutura": "filme-continuo", "mundo": "carckhe-escuro" },
     { "id": "software", "nome": "Lançamento de app ou software", "estrutura": "superficie-viva", "mundo": "desenho-tecnico" },
     { "id": "servico", "nome": "Serviço / consultoria", "estrutura": "palco-dividido", "mundo": "editorial-claro" },
     { "id": "manifesto", "nome": "Manifesto / marca com uma frase", "estrutura": "poster-tipografico", "mundo": "nenhum" },
@@ -24,7 +24,7 @@
     { "id": "pessoal", "nome": "Página pessoal / criador", "estrutura": "filme-continuo", "mundo": "editorial-claro" }
   ],
   "mundos": [
-    { "id": "cinema-escuro", "nome": "Cinema escuro", "estilo": "fotografia de cinema em luz baixa, uma fonte de luz lateral dura, sombras profundas, preto que não é preto puro, grão fino" },
+    { "id": "carckhe-escuro", "nome": "Carckhe escuro", "estilo": "fotografia de carckhe em luz baixa, uma fonte de luz lateral dura, sombras profundas, preto que não é preto puro, grão fino" },
     { "id": "editorial-claro", "nome": "Editorial claro", "estilo": "fotografia editorial de revista, luz difusa de janela grande, fundos claros, cores calmas, nitidez alta" },
     { "id": "documental", "nome": "Documental natural", "estilo": "fotografia documental com luz natural do lugar, sem retoque, texturas reais, câmera na altura dos olhos" },
     { "id": "luz-dura", "nome": "Luz dura gráfica", "estilo": "luz de sol dura ao meio-dia, sombras recortadas e geométricas, cores saturadas chapadas, céu limpo" },
