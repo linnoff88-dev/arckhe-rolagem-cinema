@@ -1,6 +1,6 @@
 # 🎬 rolagem-cinema
 
-[![Rolagem Cinema](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-rolagem-cinema/guia/es/)
+[![Rolagem Cinema](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-rolagem-cinema/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
